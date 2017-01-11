@@ -4,6 +4,7 @@ The OnyxBeacon mobile app available for [iOS](https://itunes.apple.com/ro/app/on
 
 Have too many beacons around you? Drag down the table in the Beacons tab and filter beacons by Major, Minor and UUID. If you have a beacon and the app doesn’t recognize it, the only thing you need to do is add the UUID in the Settings tab.
 
-  - go to AppStore
+##Instalation steps
+  - go to AppStore or GoogleStore
   - search for the OnyxBeacon Application
   - instal the Application
