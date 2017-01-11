@@ -2,3 +2,4 @@
 Everything what IotHackathon serves you can find here.
 ***
 
+* [Bluemix](bluemix.md)
