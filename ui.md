@@ -11,13 +11,8 @@ We use the CDN library from JQuery to build the Voting-diagrams.
 #Structure
 
 
-<table>
-    <tr>
-        <td> 
+ ![struct]( https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/structure.png) 
 
-</td>
-    </tr>£
-</table>
 
 
 
