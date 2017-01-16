@@ -30,18 +30,9 @@ In the core model third party libraries are added.
 #core.router
 The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
 
-> (function(){
->     angular
->         .module('hackarthon.core')
->         .config(function($urlRouterProvider, $stateProvider){
-
->           $urlRouterProvider
-
-
->           .otherwise('/dashboard');
-
->         });
-> })();
+`
+$urlRouterProvider.otherwise("/dashboard");
+`
 
 
 
