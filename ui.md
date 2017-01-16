@@ -10,9 +10,25 @@ We use the CDN library from JQuery to build the Voting-diagrams.
 
 #Structure
 
-
  ![struct]( https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/structure.png) 
 
+##index.html
+All librarys, controller, models and router are bound in the index.html.
+By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically
+
+`
+  <div ui-view>
+        <!--Content here -->
+  </div>
+`
+##app.model
+In the app.model our own libraries are added which we want to integrate into our project.
+
+##core.model
+In the core model third party libraries are added.
+
+#core.router
+The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
 
 
 
