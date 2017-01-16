@@ -22,13 +22,26 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
   </div>
 `
 ##app.model
-In the app.model our own libraries are added which we want to integrate into our project.
+In the app.model are own developed libraries.
 
 ##core.model
 In the core model third party libraries are added.
 
 #core.router
 The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
+
+> (function(){
+>     angular
+>         .module('hackarthon.core')
+>         .config(function($urlRouterProvider, $stateProvider){
+
+>           $urlRouterProvider
+
+
+>           .otherwise('/dashboard');
+
+>         });
+> })();
 
 
 
