@@ -22,6 +22,7 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
   </div>
 `
 ###app.model
+To get structure, external libraries are separated.
 In the app.model are own developed libraries.
 
 ###core.model
