@@ -166,7 +166,7 @@ void loop() {
         //Hint: The Connection to IBM Bluemix will beclosed after few iterations (Default MQTT-Library-Settings)
         //This Methods keeps the Connection "alive"
         iotConnection();
-        //Sending last Msg, if Connection in past iteration was lost
+        //Sending last Msg, if Connection in past iteration was lost _> handling in iotConnection()
         msgBuffer=NULL;
     }
     stateDelayer(200);
