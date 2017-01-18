@@ -9,9 +9,8 @@ Everything what IotHackathon serves you can find here.
 * Introduction [Internet-Button](internet-button)
 * [Photon Setup](photon setup)
 * [Bluemix IoT-Gateway and IoT-Devices](bluemix IoT gateway)
-* [Code](code1) for Photon-Device 1: Pause State
-* [Code](code2) for Photon-Device 2: Physical Like 
-
+* [Photon-Device 1: Pause State](device1)
+* [Photon-Device 2: Breaktime / Physical Like](device2)
 
 ##Bluemix
 * [Bluemix](bluemix)
