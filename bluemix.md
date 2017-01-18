@@ -13,5 +13,3 @@ First of all: to sign up for a Bluemix trial account you don't need to provide a
 1. Visit http://bluemix.net and provide all informations needed to sign up for an account
 2. Check your E-Mails for the activation link
 3. Your're are ready to build amazing things on Bluemix
-
-## IBM OpenWhisk
