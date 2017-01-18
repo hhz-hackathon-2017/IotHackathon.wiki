@@ -1,4 +1,5 @@
-`// This #include statement was automatically added by the Particle IDE.
+```
+// This #include statement was automatically added by the Particle IDE.
 #include "MQTT/MQTT.h"
 
 // This #include statement was automatically added by the Particle IDE.
@@ -23,7 +24,6 @@ char *IOT_USERNAME = "use-token-auth";
 InternetButton b = InternetButton();
 InternetButton c = InternetButton();
 int state=0;
-bool rainbow_mode = false;
 String msgBuffer = NULL;
 
 MQTT client(IOT_HOST, 1883, callback);
@@ -82,7 +82,6 @@ void publish(String msg, int ledgroup, int wait){
     if (client.isConnected()){
         if(state==0){
             digitalWrite(D0, HIGH);
-            
             msgBuffer = "{\"button\": \""+msg+"\"}";
             client.publish(IOT_PUBLISH, msgBuffer);
             switch(ledgroup){
@@ -174,4 +173,5 @@ void loop() {
     }
     stateLED();
     
-}`
+}
+```
