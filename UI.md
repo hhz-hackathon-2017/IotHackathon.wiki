@@ -20,7 +20,7 @@ With CanvasJs and the connection via websockets to the hhz-proton-server we make
 #Structure
 
  ![struct]( https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/structure.png) 
-
+ ![agView](https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/angular.view.png)
 ###index.html
 All librarys, controller, models and router are bound in the index.html.
 By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
