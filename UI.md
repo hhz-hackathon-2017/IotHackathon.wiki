@@ -14,7 +14,8 @@ We use Bootstrap for the styling of the UI. To add Bootstrap to your project you
 library and add it to your css folder.
 
 ##CanvasJS
-To show the incoming votes we use [CanvasJS](http://canvasjs.com/). With that our chart are responsive & can run across devices including iPhone, Android, Desktops, etc.
+To show the incoming votes we use [CanvasJS](http://canvasjs.com/). 
+With CanvasJs and the connection via websockets to the hhz-proton-server we make responsive charts which run across devices.
 
 #Structure
 
@@ -73,9 +74,10 @@ In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impe
 ```
 
 ####chart object
+To show our chart in the Ui a chart object was createt and initialized.
 
 ```
-		var chart = new CanvasJS.Chart("chartContainer",{
+	var chart = new CanvasJS.Chart("chartContainer",{
       			title: {
       				text: "Lecture Voting"
       			},
@@ -96,7 +98,22 @@ In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impe
       			]
       		});
 ```
+When a student click on the button the function "onmessage()" updating the chart-object by setting the new datapoints.
+```
+         var updateChart = function (data) {
+              switch (data.button) {
+                case 'like':
+                  dps[0] = {label: data.button , y: data.count, color: 'green'};
+                  break;
+                case 'dislike':
+                  dps[1] = {label: data.button , y: data.count, color: 'red'};
+                  break;
+                default:
 
+              }
+      			chart.render();
+      	  };
+```
 
 
 
