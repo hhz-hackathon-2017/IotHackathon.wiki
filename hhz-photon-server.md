@@ -179,10 +179,12 @@ func Get() (Wiot, Wiot) {
 
 This is the main file which executes the actual service. It brings the web-server, wiot module, and the config together. Furthermore, it implements the processing code for all incomming Photon messages/events.
 
+---
+
 ### Server Architecture
 
 ![server](images/ser-seq.png)
 
-
+The `wiot` module sets up connections to the corresponding *Photon* topics. On each incomming message it sends the data to the an Go channel. The WebSocket connection listens to the channel. If an message is pushed to the channel by one of the `wiot onMessage` functions it will process the the data an send it to the UI WebSocket endpoint. 
 
 ![server](images/server.png)
