@@ -4,8 +4,9 @@ Everything what IotHackathon serves you can find here.
 ##OnyxBeacon
 * App instalation [OnyxBeacon](beacon)
 
-##Photon
+##Particle Photon
 * Introduction [Photon](photon)
+* Internet-Button [Internet-Button](internet-button)
 
 ##Bluemix
 * [Bluemix](bluemix)
