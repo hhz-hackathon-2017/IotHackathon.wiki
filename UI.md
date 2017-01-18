@@ -19,7 +19,7 @@ library and add it to your css folder.
 
 ###index.html
 All librarys, controller, models and router are bound in the index.html.
-By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically
+By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
 
 `
   <div ui-view>
@@ -27,8 +27,7 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
   </div>
 `
 ###app.model
-To get structure, external libraries are separated.
-In the app.model are own developed libraries.
+To get structure to our project external libraries are separated from our own doveloped libraries.
 
 ###core.model
 In the core model third party libraries are added.
@@ -40,6 +39,7 @@ The core router is responsible for the routing between the individual html pages
 $urlRouterProvider.otherwise("/dashboard");
 `
 
+###dashboard
 
 
 
