@@ -7,7 +7,7 @@ Everything what IotHackathon serves you can find here.
 ##Particle Photon
 * Introduction [Photon](photon)
 * Introduction [Internet-Button](internet-button)
-* [Photon Setup][photon setup]
+* [Photon Setup][photon-setup]
 * [Code](code1) for Photon-Device 1: Pause State
 * [Code](code2) for Photon-Device 2: Physical Like 
 
