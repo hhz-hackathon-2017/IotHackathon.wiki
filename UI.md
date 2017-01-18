@@ -10,7 +10,8 @@ We use the CDN library from JQuery to build the Voting-diagrams.
 
 ##Bootstrap
 [Bootstrap](http://getbootstrap.com/) makes front-end web development faster and easier.
-We use Bootstrap for the styling of UI.
+We use Bootstrap for the styling of UI. To add Bootstrap to your project you just have to download the
+library and add it to your css folder.
 
 #Structure
 
