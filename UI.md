@@ -34,7 +34,19 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
 To get structure to our project external libraries are separated from our own doveloped libraries.
 
 ###core.model
-In the core model third party libraries are added.
+In the core model third party libraries are added. actually we don't use other angular libs but we provide with the core model scalability,  you can just inject angular libs to the root scope by reference the third party libraries in the core model.
+
+```
+(function () {
+  angular.module('hackarthon.core',[
+
+    'ui.router',
+    'third-party'
+
+  ]);
+})();
+
+```
 
 ###core.router
 The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
@@ -120,7 +132,11 @@ In the frontend the block-chart-tag will be then refreshed.
 ```
 <p id="chartContainer" style="height: 300px; width: 800;">
 ```
+## User Web Interface
 
+Check the UI:
+
+http://hhz-photon.eu-gb.mybluemix.net/#/dashboard
 
 
 
