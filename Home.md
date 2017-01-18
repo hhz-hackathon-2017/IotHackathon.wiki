@@ -6,7 +6,7 @@ Everything what IotHackathon serves you can find here.
 
 ##Particle Photon
 * Introduction [Photon](photon)
-* Internet-Button [Internet-Button](internet-button)
+* Introduction [Internet-Button](internet-button)
 
 ##Bluemix
 * [Bluemix](bluemix)
