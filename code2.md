@@ -5,6 +5,8 @@
 // This #include statement was automatically added by the Particle IDE.
 #include "InternetButton/InternetButton.h"
 
+//This Script based on the MQTT-Example in the Photon-Libary of the Photon-WEB-IDE
+
 #define LEDGR0_1 11 //LED #11
 #define LEDGR0_2 1 //LED #1
 #define LEDGR1_1 2 //LED #2
@@ -14,20 +16,20 @@
 
 void callback(char* topic, byte* payload, unsigned int length);
 
-//char *IOT_CLIENT = "d:6s67fk:photon:hhz-photon"; //Device1
-char *IOT_CLIENT = "d:6s67fk:photon:hhz-photon2"; //Device2
-char *IOT_HOST = "6s67fk.messaging.internetofthings.ibmcloud.com";  
-//char *IOT_PASSWORD = "Fl*7sxTFDIy@va_FpI"; //Device1
-char *IOT_PASSWORD = "48_eV@Mh8@WjVeB7dr"; //Device2
+char *IOT_CLIENT = "d:<yourOrgUnit>:<yourDeviceType>:<yourDeviceName>"; //Device2
+char *IOT_HOST = "<yourOrgUnit>.messaging.internetofthings.ibmcloud.com";  
+char *IOT_PASSWORD = "<yourDeviceAPIKey>"; //Device2
 char *IOT_PUBLISH = "iot-2/evt/input/fmt/json";  
 char *IOT_USERNAME = "use-token-auth";
 InternetButton b = InternetButton();
-InternetButton c = InternetButton();
+InternetButton c = InternetButton(); 
 int state=0;
 String msgBuffer = NULL;
 
+//MQTT-Connection
 MQTT client(IOT_HOST, 1883, callback);
 
+//Connection-Method
 void iotConnection(){
     //Connect Photon to Bluemix
     client.connect(IOT_CLIENT, IOT_USERNAME, IOT_PASSWORD);
@@ -41,11 +43,12 @@ void iotConnection(){
     }
 }
 
+//For debugging -> https://console.particle.io/logs
 void plog (String msg){
     Particle.publish(msg);
 }
 
-// recieve message
+//Recieve message -> if your want to handle incoming messages
 void callback(char* topic, byte* payload, unsigned int length) {
     char p[length + 1];
     memcpy(p, payload, length);
@@ -53,6 +56,7 @@ void callback(char* topic, byte* payload, unsigned int length) {
     String message(p);
 }
 
+//Start-LED-Effect
 void initLED(int duration){
     RGB.control(true);
     for(int i=1; i<=12;i++){
@@ -67,6 +71,8 @@ void initLED(int duration){
     delay(1000);
     stateLEDOff();
 }
+
+//Setup-Method
 void setup() {
     b.begin();
     //Set Pins
@@ -78,6 +84,8 @@ void setup() {
     plog("Init passed!");
     b.setBrightness(10);
 }
+
+//Msg-Publish-Method
 void publish(String msg, int ledgroup, int wait){
     if (client.isConnected()){
         if(state==0){
@@ -125,12 +133,15 @@ void publish(String msg, int ledgroup, int wait){
     }
     delay(wait);
 }
+//LED-Blinking in IDLE-Mode
 void stateLED(){
     b.ledOn(6, 255,255,255);
     delay(200);
     b.ledOff(6);
     delay(200);
 }
+
+//Switch-Off all LEDs
 void stateLEDOff(){
     b.ledOff(LEDGR0_1);
     b.ledOff(LEDGR0_2);
@@ -141,14 +152,21 @@ void stateLEDOff(){
     RGB.color(0, 0, 0);
     digitalWrite(D0, LOW);
 }
+
+//Waittime for Buttons -> Delay between 2 clicks
 void stateDelayer(int wait){
     delay(wait);
     state = 0;
     delay(wait);
 }
+
+//Main-Loop
 void loop() {
     if (client.isConnected()==false){
+        //Hint: The Connection to IBM Bluemix will beclosed after few iterations (Default MQTT-Library-Settings)
+        //This Methods keeps the Connection "alive"
         iotConnection();
+        //Sending last Msg, if Connection in past iteration was lost
         msgBuffer=NULL;
     }
     stateDelayer(200);
