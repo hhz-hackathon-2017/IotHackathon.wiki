@@ -15,5 +15,7 @@ Everything what IotHackathon serves you can find here.
 ##Bluemix
 * [Bluemix](bluemix)
 
-##User Interface
-* [UI structure](ui)
+## HHZ-Photon Service
+
+* [Backend](hhz-photon-server)
+* [Frontend](ui)
