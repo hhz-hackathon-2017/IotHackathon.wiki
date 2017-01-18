@@ -13,6 +13,9 @@ We use the CDN library from JQuery to build the Voting-diagrams.
 We use Bootstrap for the styling of the UI. To add Bootstrap to your project you just have to download the
 library and add it to your css folder.
 
+##CanvasJS
+To show the incoming votes we use [CanvasJS](http://canvasjs.com/). With that our chart are responsive & can run across devices including iPhone, Android, Desktops, etc.
+
 #Structure
 
  ![struct]( https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/structure.png) 
@@ -39,7 +42,11 @@ The core router is responsible for the routing between the individual html pages
 $urlRouterProvider.otherwise("/dashboard");
 `
 
-###dashboard
+##dashboard
+
+###dashboard.ctr.js
+In the ctr
+
 
 
 
