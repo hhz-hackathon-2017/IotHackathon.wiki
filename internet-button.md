@@ -6,6 +6,6 @@ The Internet-Button is an presetup of different microelectronic parts like
 * 2 LEDs
 * 4 Button
 
-
+The Photon fits perfect on the Internet-Button and is covered by the Internet-Button-Case
 
 [Internet-Button](https://www.particle.io/products/hardware/internet-button)
