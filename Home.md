@@ -8,7 +8,7 @@ Everything what IotHackathon serves you can find here.
 * Introduction [Photon](photon)
 * Introduction [Internet-Button](internet-button)
 
-* Photon code for [Device 1: Pause State](photon code for Device 1: Pause State)
+* Photon code for Device 1: Pause State[code1](code1)
 
 
 ##Bluemix
