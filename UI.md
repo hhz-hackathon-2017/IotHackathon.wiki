@@ -31,7 +31,18 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
   </div>
 `
 ###app.model
-To get structure to our project external libraries are separated from our own doveloped libraries.
+To get structure to our project external libraries are separated from our own doveloped module-libraries.
+
+```
+(function () {
+  angular.module('hackarthon',[
+
+    'hackarthon.core',
+    'hackarthon.dashboard'
+
+  ]);
+})();
+```
 
 ###core.model
 In the core model third party libraries are added. actually we don't use other angular libs but we provide with the core model scalability,  you can just inject angular libs to the root scope by reference the third party libraries in the core model.
