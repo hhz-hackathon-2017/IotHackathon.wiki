@@ -8,4 +8,4 @@ The Internet-Button is an presetup of different microelectronic parts like
 
 
 
-[Photon](https://www.particle.io/products/hardware/internet-button)
+[Internet-Button](https://www.particle.io/products/hardware/internet-button)
