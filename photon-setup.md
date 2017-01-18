@@ -7,7 +7,7 @@ In this setup we will connect and flash a photon via [Particle-WEB-IDE](https://
 5. Plug your Photon via USB to a power-supply
 6. Select your powered Photon in the Photon-App ("Photon-XXXX"; XXXX will be a unique 4-digit code) 
 7. Go to your WiFi-Setting on your Smartphone and select the Photon (Accesspoint) 
-8. Return into the Photon-App, select your "own" (at Home e.g.) Accesspoint and enter your "own" WiFi-Keycode
+8. Return into the Photon-App, select your "own" (at Home et al) Accesspoint and enter your "own" WiFi-Keycode
 9. The App will flash the Photon ->The WiFi-Credentials will be stored an the Photon!!! "edit" your Photon if you want to change your SSID
 
 Hint: If the Mini-Neo-Pixel in the middle blinking green there is a connection-problem
