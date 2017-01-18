@@ -74,7 +74,7 @@ In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impe
 ```
 
 ####chart object
-To show our chart in the Ui a chart object was createt and initialized.
+To show our chart in the Ui a block-chart object was createt and initialized with CanvasJS.
 
 ```
 	var chart = new CanvasJS.Chart("chartContainer",{
@@ -98,7 +98,8 @@ To show our chart in the Ui a chart object was createt and initialized.
       			]
       		});
 ```
-When a student click on the button the function "onmessage()" updating the chart-object by setting the new datapoints.
+When a student click on the button the function "onmessage()" updating the chart-object by setting the new data points and render the chart-object.
+
 ```
          var updateChart = function (data) {
               switch (data.button) {
@@ -113,6 +114,11 @@ When a student click on the button the function "onmessage()" updating the chart
               }
       			chart.render();
       	  };
+```
+
+In the frontend the block-chart-tag will be then refreshed.
+```
+<p id="chartContainer" style="height: 300px; width: 800;">
 ```
 
 
