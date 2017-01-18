@@ -45,7 +45,59 @@ $urlRouterProvider.otherwise("/dashboard");
 ##dashboard
 
 ###dashboard.ctr.js
-In the ctr
+####connection
+In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impemented.
+
+```
+          ws = new WebSocket("ws://"+ window.location.host + "/ws");
+
+          ws.onopen = function (e) {
+            console.log("onopen:", arguments);
+          };
+
+          ws.onclose = function (e) {
+            console.log("onclose:", arguments);
+          };
+
+          ws.onmessage = function (e) {
+            console.log("onmessage:", arguments);
+            var data = JSON.parse(e.data);
+            updateChart(data.data);
+            updateChart2(data.data);
+          };
+
+          ws.onerror = function (e) {
+            console.log("onerror:", arguments);
+          };
+        };
+```
+
+####chart object
+
+```
+		var chart = new CanvasJS.Chart("chartContainer",{
+      			title: {
+      				text: "Lecture Voting"
+      			},
+      			axisY: {
+      				suffix: " votes"
+      			},
+      			legend :{
+      				verticalAlign: 'bottom',
+      				horizontalAlign: "center"
+      			},
+      			data: [
+      			{
+      				type: "column",
+      				bevelEnabled: true,
+      				indexLabel: "{y} votes",
+      				dataPoints: dps
+      			}
+      			]
+      		});
+```
+
+
 
 
 
