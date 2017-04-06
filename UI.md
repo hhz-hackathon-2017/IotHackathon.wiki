@@ -1,29 +1,29 @@
-#Components
+# Components
 
-##AngularJs
+## AngularJs
 The UI was build with [AngularJs](https://angularjs.org/) wich is a structural framework for dynamic web apps.
 To add AngularJs to your project you just have to download the library from the official website and add it to your javascript folder.
 
-##JQuery
+## JQuery
 [JQuery](https://jquery.com/) is a fast, small, and feature-rich JavaScript library. 
 We use the CDN library from JQuery to build the Voting-diagrams.
 
-##Bootstrap
+## Bootstrap
 [Bootstrap](http://getbootstrap.com/) makes front-end web development faster and easier.
 We use Bootstrap for the styling of the UI. To add Bootstrap to your project you just have to download the
 library and add it to your css folder.
 
-##CanvasJS
+## CanvasJS
 To show the incoming votes we use [CanvasJS](http://canvasjs.com/). 
 With CanvasJs and the connection via websockets to the hhz-proton-server we make responsive charts which run across devices.
 
-#Structure
+# Structure
 
  ![struct]( https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/structure.png) 
 #### Example for loading behaviour
  ![agView](https://github.com/hhz-hackathon-2017/IotHackathon/blob/master/angular.view.png)
 
-###index.html
+### index.html
 All librarys, controller, models and router are bound in the index.html.
 By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
 
@@ -32,7 +32,7 @@ By using the AngularJs widget "ui-view" the individual html pages are loaded dyn
         <!--Content here -->
   </div>
 `
-###app.model
+### app.model
 To get structure to our project external libraries are separated from our own doveloped module-libraries.
 
 ```
@@ -46,7 +46,7 @@ To get structure to our project external libraries are separated from our own do
 })();
 ```
 
-###core.model
+### core.model
 In the core model third party libraries are added. actually we don't use other angular libs but we provide with the core model scalability,  you can just inject angular libs to the root scope by reference the third party libraries in the core model.
 
 ```
@@ -61,7 +61,7 @@ In the core model third party libraries are added. actually we don't use other a
 
 ```
 
-###core.router
+### core.router
 The core router is responsible for the routing between the individual html pages and the other routers. In case of non-existent destination addresses, the dashboard is always called.
 
 ```
@@ -76,10 +76,10 @@ The core router is responsible for the routing between the individual html pages
 })();
 ```
 
-##dashboard
+## dashboard
 
-###dashboard.ctr.js
-####connection
+### dashboard.ctr.js
+#### connection
 In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impemented.
 
 ```
