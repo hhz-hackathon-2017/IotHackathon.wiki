@@ -106,7 +106,7 @@ In the dashboard.ctr is the logic for the connection to the hhz-prton-serve impe
         };
 ```
 
-####chart object
+#### chart object
 To show our chart in the Ui a block-chart object was createt and initialized with CanvasJS.
 
 ```
