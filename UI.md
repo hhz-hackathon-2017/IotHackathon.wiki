@@ -27,11 +27,11 @@ With CanvasJs and the connection via websockets to the hhz-proton-server we make
 All librarys, controller, models and router are bound in the index.html.
 By using the AngularJs widget "ui-view" the individual html pages are loaded dynamically to the index.html.
 
-`
+```
   <div ui-view>
         <!--Content here -->
   </div>
-`
+```
 ### app.model
 To get structure to our project external libraries are separated from our own doveloped module-libraries.
 
