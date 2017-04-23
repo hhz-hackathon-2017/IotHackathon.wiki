@@ -1,7 +1,7 @@
 # Welcome to the IotHackathon wiki!
 Everything what IotHackathon serves you can find here.
 ***
-##OnyxBeacon
+## OnyxBeacon
 * App instalation [OnyxBeacon](beacon)
 
 ## Particle Photon
