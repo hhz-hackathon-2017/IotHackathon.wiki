@@ -4,7 +4,7 @@ Everything what IotHackathon serves you can find here.
 ##OnyxBeacon
 * App instalation [OnyxBeacon](beacon)
 
-##Particle Photon
+## Particle Photon
 * Introduction [Photon](photon)
 * Introduction [Internet-Button](internet-button)
 * [Photon Setup](photon setup)
@@ -12,7 +12,7 @@ Everything what IotHackathon serves you can find here.
 * [Photon-Device 1: Pause State](device1)
 * [Photon-Device 2: Breaktime / Physical Like](device2)
 
-##Bluemix
+## Bluemix
 * [Bluemix](bluemix)
 
 ## HHZ-Photon Service
